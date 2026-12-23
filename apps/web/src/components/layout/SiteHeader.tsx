@@ -26,11 +26,13 @@ export function SiteHeader() {
       <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-4 px-5 max-[360px]:gap-2 max-[360px]:px-3 sm:px-8">
         <a
           href="/#hero"
-          className="inline-flex min-h-11 items-center gap-2.5 text-sm font-bold tracking-tight transition-opacity hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary max-[360px]:gap-1.5 max-[360px]:text-xs"
+          aria-label="DRY home"
+          className="inline-flex min-h-11 shrink-0 items-center text-foreground transition-opacity hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          <span aria-hidden="true" className="h-3 w-3 bg-blue-600" />
-          SUPER<span className="font-normal text-muted-foreground">/</span>
-          PROFILE
+          <span
+            aria-hidden="true"
+            className="site-brand-logo h-5 w-16 shrink-0 sm:h-6 sm:w-20"
+          />
         </a>
 
         <nav
